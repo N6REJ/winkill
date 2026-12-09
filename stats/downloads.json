@@ -3,23 +3,23 @@
   "owner": "N6REJ",
   "repo": "winkill",
   "visibility": "public",
-  "generatedAt": "2026-12-08T17:35:43.430Z",
+  "generatedAt": "2026-12-09T19:53:44.202Z",
   "stats": {
     "total": 98,
-    "day": 15,
+    "day": 0,
     "week": 21,
     "month": 26
   },
   "partial": {
     "day": false,
-    "week": true,
+    "week": false,
     "month": false
   },
   "snapshots": {
     "windowDays": 180,
-    "count": 58,
+    "count": 59,
     "firstDate": "2026-10-11",
-    "lastDate": "2026-12-08",
+    "lastDate": "2026-12-09",
     "series": {
       "2026-10-11": 24,
       "2026-10-12": 24,
@@ -78,7 +78,8 @@
       "2026-12-05": 81,
       "2026-12-06": 81,
       "2026-12-07": 83,
-      "2026-12-08": 98
+      "2026-12-08": 98,
+      "2026-12-09": 98
     }
   },
   "profile": {
